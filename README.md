@@ -1,4 +1,10 @@
-# React + TypeScript + Vite
+# Xoco Studio Pro
+
+[![Deploy static content to Pages](https://github.com/xocotop-art/xocostudio-app-pro/actions/workflows/deploy.yml/badge.svg)](https://github.com/xocotop-art/xocostudio-app-pro/actions/workflows/deploy.yml)
+
+Professional 3D World App Builder.
+
+Live: [https://xocotop-art.github.io/xocostudio-app-pro/](https://xocotop-art.github.io/xocostudio-app-pro/)
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
